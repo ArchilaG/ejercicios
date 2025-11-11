@@ -12,7 +12,7 @@ Reglas:
 
 
 """
-import time
+
 
 edad = int(input("Ingrese la edad \n"))
 
